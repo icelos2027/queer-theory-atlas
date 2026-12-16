@@ -1,0 +1,15 @@
+{
+  "name": "酷儿理论群像",
+  "short_name": "酷儿群像",
+  "description": "朱迪斯·巴特勒与酷儿理论作者的叙事导读",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2ede5",
+  "theme_color": "#f2ede5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
